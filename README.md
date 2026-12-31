@@ -23,7 +23,7 @@ InkTwin is a tattoo try-on that runs in your browser. You put a design on a 3D b
 InkTwin is closed-source, so its code isn't here. This repository is for feedback.
 
 <p align="center">
-  <img alt="An octopus dragged onto a forearm, moved as a purple stencil, turned, and shown on four skin tones" src="images/demo.webp" />
+  <img alt="An octopus picked from the designs page, moved along a forearm as a purple stencil, made bigger, then shown on a bent arm and three skin tones" src="images/demo.webp" />
 </p>
 
 ## Features
@@ -66,25 +66,32 @@ InkTwin is closed-source, so its code isn't here. This repository is for feedbac
 
 ## Screenshots
 
-These come straight from the app, with no retouching. The body and skin tone pictures are separate shots joined side by side.
+These come straight from the app, with no retouching. The body and skin tone pictures are separate shots joined side by side, and the people on the Twins page are made up.
 
 <table>
   <tr>
     <td colspan="2"><img alt="An octopus tattoo on a forearm, close up" src="images/ink-close-up.jpg"><br><b>Up close</b> - the ink has the same pores and shine as the skin around it</td>
   </tr>
   <tr>
-    <td width="50%"><img alt="The whole InkTwin screen with an octopus tattoo selected on a forearm" src="images/whole-screen.jpg"><br><b>The whole screen</b> - the body fills it, with the design tray below</td>
-    <td width="50%"><img alt="A drawing of a moth next to the same moth as a tattoo" src="images/adding-a-picture.jpg"><br><b>Adding a picture</b> - your drawing next to the tattoo it becomes</td>
+    <td width="50%"><img alt="The whole InkTwin screen with an octopus tattoo selected on a forearm" src="images/whole-screen.jpg"><br><b>The whole screen</b> - your designs on the left, and the body, skin tone and sizes on the right</td>
+    <td width="50%"><img alt="The designs page, with the octopus card turned over to show it on skin" src="images/designs-page.jpg"><br><b>The designs page</b> - point at a drawing and it turns over to show it on skin</td>
   </tr>
   <tr>
+    <td width="50%"><img alt="A drawing of a moth next to the same moth as a tattoo" src="images/adding-a-picture.jpg"><br><b>Adding a picture</b> - your drawing next to the tattoo it becomes</td>
     <td width="50%"><img alt="The female and male bodies with the same rose and octopus tattoos" src="images/both-bodies.jpg"><br><b>Both bodies</b> - the same two tattoos after switching</td>
+  </tr>
+  <tr>
     <td width="50%"><img alt="A moth tattoo between the shoulder blades of the male body" src="images/moth-on-back.jpg"><br><b>A larger piece</b> - a 22 cm moth on the back</td>
+    <td width="50%"><img alt="A lifted and bent arm with an octopus tattoo on the forearm, next to the sliders that move it" src="images/moved-arm.jpg"><br><b>A moved arm</b> - the tattoo keeps its place on the skin</td>
   </tr>
   <tr>
     <td colspan="2"><img alt="The same octopus tattoo on five skin tones, from light to dark" src="images/skin-tones.jpg"><br><b>Skin tones</b> - one tattoo on five of the nine tones</td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img alt="InkTwin at phone size, showing the whole body" src="images/phone-start.jpg" width="32%"> <img alt="InkTwin at phone size, zoomed in on a forearm tattoo" src="images/phone-with-tattoo.jpg" width="32%"><br><b>Phone layout</b> - before and after adding a tattoo, in a phone-sized browser window</td>
+    <td colspan="2"><img alt="Three twins turn around as the pointer reaches them, then one is opened and its peony is tried on another twin" src="images/twins-page.webp"><br><b>The Twins page</b> - point at a shared twin to turn it around, press it to open it, and try its tattoos on your own twin</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img alt="The designs page at phone size" src="images/phone-designs.jpg" width="32%"> <img alt="InkTwin at phone size, zoomed in on a forearm tattoo" src="images/phone-with-tattoo.jpg" width="32%"> <img alt="The Twins page at phone size, showing one twin" src="images/phone-twins.jpg" width="32%"><br><b>Phone layout</b> - the designs page, a tattoo on a forearm and the Twins page, in a phone-sized browser window</td>
   </tr>
 </table>
 
