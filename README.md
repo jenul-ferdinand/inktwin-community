@@ -9,6 +9,8 @@
 <h3 align="center">
   <a href="https://inktwin.com.au">Open InkTwin</a>
   <span> · </span>
+  <a href="https://github.com/jenul-ferdinand/inktwin-community/releases">What's new</a>
+  <span> · </span>
   <a href="#screenshots">Screenshots</a>
   <span> · </span>
   <a href="https://github.com/jenul-ferdinand/inktwin-community/issues/new/choose">Report a bug or suggest a feature</a>
@@ -20,7 +22,7 @@
 
 InkTwin is a tattoo try-on that runs in your browser. You put a design on a 3D body, move it to the spot you have in mind, and see how the ink would look there.
 
-InkTwin is closed-source, so its code isn't here. This repository is for feedback.
+InkTwin is closed-source, so its code isn't here. This repository is for feedback and release notes.
 
 <p align="center">
   <img alt="An octopus picked from the designs page, moved along a forearm as a purple stencil, made bigger, then shown on a bent arm and three skin tones" src="images/demo.webp" />
